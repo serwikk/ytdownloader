@@ -2,11 +2,10 @@ import yt_dlp
 from utils.get_config import get_config
 
 
-def main():
+def download(url):
 
     config = get_config()
     path = config.get('path') 
-
 
     ydl_opts = {
         'format': 'bestaudio/best',
@@ -18,8 +17,6 @@ def main():
         }]
     }
 
-
-    url = input("Enter the YouTube video URL: ")
     print(f"Downloading audio from URL: '{url}'")
 
     with yt_dlp.YoutubeDL(ydl_opts) as ydl:
@@ -33,7 +30,3 @@ def main():
     # if separar == 'y':
     #     from separate_stems import main as separate_main
     #     separate_main()
-
-
-if __name__ == "__main__":
-    main()

@@ -12,8 +12,3 @@ def get_config():
     return {
         'path': path
     }
-
-
-
-if __name__ == "__main__":
-    get_config()
